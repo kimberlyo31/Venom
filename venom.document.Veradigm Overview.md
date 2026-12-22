@@ -150,9 +150,6 @@ Priorities are not always aligned. One leadership group asks for one thing. Cust
 | Melissa | Will send me the HVS documents. |
 | Bob | Designing CPQ for the HVS bundles. |
 
-- [ ] Sync with Jason.
-- [ ] Get the HVS documents from Melissa.
-
 ## Glossary
 
 | Term | Meaning |
